@@ -597,7 +597,7 @@
    "meilleur_score": 62.9,
    "url": "https://www.immobilier.notaires.fr/fr/annonce-immo/vente/maison/maubeuge-59/1734280",
    "titre": "Maison 9 pieces a Maubeuge (notaire)",
-   "derniere_vue": "2026-11-29",
+   "derniere_vue": "2026-12-16",
    "nouvelle": false,
    "baisse_prix_pct": 0.056872037914691975
   },
@@ -3463,14 +3463,18 @@
     {
      "date": "2026-10-19",
      "prix": 102000.0
+    },
+    {
+     "date": "2026-12-16",
+     "prix": 100000.0
     }
    ],
-   "meilleur_score": 33.4,
+   "meilleur_score": 35.6,
    "url": "https://www.immobilier.notaires.fr/fr/annonce-immo/vente/appartement/lille-59/1904618",
    "titre": "Appartement 1 pieces a Lille (notaire)",
-   "derniere_vue": "2026-10-27",
+   "derniere_vue": "2026-12-16",
    "nouvelle": false,
-   "baisse_prix_pct": 0.0
+   "baisse_prix_pct": 0.019607843137254943
   },
   "notaires:1918907": {
    "premiere_vue": "2026-10-19",
@@ -5749,7 +5753,7 @@
    "meilleur_score": 30.1,
    "url": "https://www.immobilier.notaires.fr/fr/annonce-immo/vente/maison/lens-62/2065808",
    "titre": "Maison pieces a Lens (notaire)",
-   "derniere_vue": "2026-12-07",
+   "derniere_vue": "2026-12-16",
    "nouvelle": false,
    "baisse_prix_pct": 0.09615384615384615
   },
@@ -20512,7 +20516,7 @@
    "meilleur_score": 42.1,
    "url": "https://www.immobilier.notaires.fr/fr/annonce-immo/vente/maison/cambrai-59/2102279",
    "titre": "Maison 5 pieces a Cambrai (notaire)",
-   "derniere_vue": "2026-12-13",
+   "derniere_vue": "2026-12-16",
    "nouvelle": false,
    "baisse_prix_pct": 0.0
   },
@@ -22781,14 +22785,18 @@
     {
      "date": "2026-11-19",
      "prix": 119900.0
+    },
+    {
+     "date": "2026-12-16",
+     "prix": 117500.0
     }
    ],
-   "meilleur_score": 30.8,
+   "meilleur_score": 31.9,
    "url": "https://www.bienici.com/annonce/vente/corbeil-essonnes/appartement/2pieces/iad-france-2146353",
    "titre": "Vente Appartement 2 pièces",
    "derniere_vue": "2026-12-16",
    "nouvelle": false,
-   "baisse_prix_pct": 0.01721311475409837
+   "baisse_prix_pct": 0.03688524590163933
   },
   "bienici:iad-france-2132281": {
    "premiere_vue": "2026-11-04",
@@ -23211,7 +23219,7 @@
    "meilleur_score": 26.4,
    "url": "https://www.bienici.com/annonce/vente/meaux/appartement/2pieces/iad-france-2115912",
    "titre": "Vente Appartement 2 pièces",
-   "derniere_vue": "2026-12-10",
+   "derniere_vue": "2026-12-16",
    "nouvelle": false,
    "baisse_prix_pct": 0.0
   },
@@ -28114,14 +28122,18 @@
     {
      "date": "2026-11-10",
      "prix": 114800.0
+    },
+    {
+     "date": "2026-12-16",
+     "prix": 99900.0
     }
    ],
-   "meilleur_score": 24.3,
+   "meilleur_score": 28.3,
    "url": "https://www.immobilier.notaires.fr/fr/annonce-immo/vente/appartement/valenciennes-59/2104458",
    "titre": "Appartement 2 pieces a Valenciennes (notaire)",
    "derniere_vue": "2026-12-16",
    "nouvelle": false,
-   "baisse_prix_pct": 0.0
+   "baisse_prix_pct": 0.1297909407665505
   },
   "bienici:ag756981-559146458": {
    "premiere_vue": "2026-11-10",
@@ -31830,14 +31842,18 @@
     {
      "date": "2026-11-17",
      "prix": 164000.0
+    },
+    {
+     "date": "2026-12-16",
+     "prix": 155000.0
     }
    ],
-   "meilleur_score": 33.7,
+   "meilleur_score": 37.7,
    "url": "https://www.bienici.com/annonce/vente/aubervilliers/appartement/2pieces/iad-france-2159456",
    "titre": "Vente Appartement 2 pièces",
    "derniere_vue": "2026-12-16",
    "nouvelle": false,
-   "baisse_prix_pct": 0.0
+   "baisse_prix_pct": 0.054878048780487854
   },
   "bienici:mgc-BPBSGGUCO281474977566794": {
    "premiere_vue": "2026-11-17",
@@ -31948,7 +31964,7 @@
    "meilleur_score": 30.6,
    "url": "https://www.immobilier.notaires.fr/fr/annonce-immo/vente/maison/henin-beaumont-62/1953613",
    "titre": "Maison 4 pieces a Hénin-Beaumont (notaire)",
-   "derniere_vue": "2026-11-24",
+   "derniere_vue": "2026-12-16",
    "nouvelle": false,
    "baisse_prix_pct": 0.0
   },
@@ -31988,14 +32004,18 @@
     {
      "date": "2026-11-17",
      "prix": 249900.0
+    },
+    {
+     "date": "2026-12-16",
+     "prix": 245000.0
     }
    ],
-   "meilleur_score": 29.0,
+   "meilleur_score": 32.0,
    "url": "https://www.bienici.com/annonce/vente/aulnay-sous-bois/maison/3pieces/dr-house-immo-1-1147884",
    "titre": "Pavillon secteur recherché - école à proximité !!!",
-   "derniere_vue": "2026-12-14",
+   "derniere_vue": "2026-12-16",
    "nouvelle": false,
-   "baisse_prix_pct": 0.0
+   "baisse_prix_pct": 0.019607843137254943
   },
   "bienici:hektor-APOGEE-11557": {
    "premiere_vue": "2026-11-17",
@@ -48111,6 +48131,411 @@
    "meilleur_score": 24.1,
    "url": "https://www.bienici.com/annonce/vente/creteil/appartement/1piece/adapt-immo-940047904",
    "titre": "Appartement",
+   "derniere_vue": "2026-12-16",
+   "nouvelle": true,
+   "baisse_prix_pct": 0.0
+  },
+  "bienici:iad-france-2180466": {
+   "premiere_vue": "2026-12-16",
+   "prix": [
+    {
+     "date": "2026-12-16",
+     "prix": 100000.0
+    }
+   ],
+   "meilleur_score": 60.8,
+   "url": "https://www.bienici.com/annonce/vente/evry-courcouronnes/appartement/3pieces/iad-france-2180466",
+   "titre": "Vente Appartement 3 pièces",
+   "derniere_vue": "2026-12-16",
+   "nouvelle": true,
+   "baisse_prix_pct": 0.0
+  },
+  "bienici:mgc-BPEBNFRPI281474977611332": {
+   "premiere_vue": "2026-12-16",
+   "prix": [
+    {
+     "date": "2026-12-16",
+     "prix": 231000.0
+    }
+   ],
+   "meilleur_score": 53.9,
+   "url": "https://www.bienici.com/annonce/vente/colombes/appartement/2pieces/mgc-BPEBNFRPI281474977611332",
+   "titre": "BRS : DERNIER ÉTAGE – 59 M² – BALCON DE 14 M² – 2 PIÈCES ÉVOLUTIF FUTUR TRAM T1 EN PIED DE RESIDENCE",
+   "derniere_vue": "2026-12-16",
+   "nouvelle": true,
+   "baisse_prix_pct": 0.0
+  },
+  "bienici:mgc-BPPANMABE281474977610800": {
+   "premiere_vue": "2026-12-16",
+   "prix": [
+    {
+     "date": "2026-12-16",
+     "prix": 165500.0
+    }
+   ],
+   "meilleur_score": 40.7,
+   "url": "https://www.bienici.com/annonce/vente/drancy/appartement/2pieces/mgc-BPPANMABE281474977610800",
+   "titre": "SUPERBE T2 AVEC BALCON – TRANSPORTS D'ÉLITE & CADRE PRATIQUE",
+   "derniere_vue": "2026-12-16",
+   "nouvelle": true,
+   "baisse_prix_pct": 0.0
+  },
+  "bienici:guy-hoquet-immo-facile-7856454": {
+   "premiere_vue": "2026-12-16",
+   "prix": [
+    {
+     "date": "2026-12-16",
+     "prix": 179000.0
+    }
+   ],
+   "meilleur_score": 37.6,
+   "url": "https://www.bienici.com/annonce/vente/massy/appartement/2pieces/guy-hoquet-immo-facile-7856454",
+   "titre": "Appartement Massy 2 pièce(s) 53.61 m2",
+   "derniere_vue": "2026-12-16",
+   "nouvelle": true,
+   "baisse_prix_pct": 0.0
+  },
+  "notaires:2027717": {
+   "premiere_vue": "2026-12-16",
+   "prix": [
+    {
+     "date": "2026-12-16",
+     "prix": 165700.0
+    }
+   ],
+   "meilleur_score": 37.5,
+   "url": "https://www.immobilier.notaires.fr/fr/annonce-immo/vente/appartement/lille-59/2027717",
+   "titre": "Appartement 2 pieces a Lille (notaire)",
+   "derniere_vue": "2026-12-16",
+   "nouvelle": true,
+   "baisse_prix_pct": 0.0
+  },
+  "bienici:mgc-BPEBNCHDI281474977611433": {
+   "premiere_vue": "2026-12-16",
+   "prix": [
+    {
+     "date": "2026-12-16",
+     "prix": 179000.0
+    }
+   ],
+   "meilleur_score": 37.2,
+   "url": "https://www.bienici.com/annonce/vente/argenteuil/appartement/2pieces/mgc-BPEBNCHDI281474977611433",
+   "titre": "RARE – GRAND 2 PIÈCES DE 51 M² AU 5ÈME ÉTAGE AVEC BALCON",
+   "derniere_vue": "2026-12-16",
+   "nouvelle": true,
+   "baisse_prix_pct": 0.0
+  },
+  "bienici:mgc-BPBSGMAAN281474977611459": {
+   "premiere_vue": "2026-12-16",
+   "prix": [
+    {
+     "date": "2026-12-16",
+     "prix": 140000.0
+    }
+   ],
+   "meilleur_score": 36.9,
+   "url": "https://www.bienici.com/annonce/vente/melun/appartement/2pieces/mgc-BPBSGMAAN281474977611459",
+   "titre": "T2 50 m² neuf – Melun – PTZ, proche RER",
+   "derniere_vue": "2026-12-16",
+   "nouvelle": true,
+   "baisse_prix_pct": 0.0
+  },
+  "bienici:ag773658-567459659": {
+   "premiere_vue": "2026-12-16",
+   "prix": [
+    {
+     "date": "2026-12-16",
+     "prix": 154000.0
+    }
+   ],
+   "meilleur_score": 36.0,
+   "url": "https://www.bienici.com/annonce/vente/drancy/appartement/2pieces/ag773658-567459659",
+   "titre": "T2 - Drancy",
+   "derniere_vue": "2026-12-16",
+   "nouvelle": true,
+   "baisse_prix_pct": 0.0
+  },
+  "bienici:era-2-61820833": {
+   "premiere_vue": "2026-12-16",
+   "prix": [
+    {
+     "date": "2026-12-16",
+     "prix": 162900.0
+    }
+   ],
+   "meilleur_score": 33.4,
+   "url": "https://www.bienici.com/annonce/vente/evry-courcouronnes/appartement/4pieces/era-2-61820833",
+   "titre": "Appartement Evry-courcouronnes 4 pièce(s) 77.38 m2",
+   "derniere_vue": "2026-12-16",
+   "nouvelle": true,
+   "baisse_prix_pct": 0.0
+  },
+  "bienici:mgc-BPANTALPE281474977610400": {
+   "premiere_vue": "2026-12-16",
+   "prix": [
+    {
+     "date": "2026-12-16",
+     "prix": 128000.0
+    }
+   ],
+   "meilleur_score": 32.4,
+   "url": "https://www.bienici.com/annonce/vente/corbeil-essonnes/appartement/2pieces/mgc-BPANTALPE281474977610400",
+   "titre": "BAISSE DE PRIX -  - VOTRE PREMIER CHEZ-VOUS ! T2 NEUF À MOINS DE 130 000€ - RER - PTZ - TVA 5.5",
+   "derniere_vue": "2026-12-16",
+   "nouvelle": true,
+   "baisse_prix_pct": 0.0
+  },
+  "bienici:mgc-BPEBNQUPO281474977611619": {
+   "premiere_vue": "2026-12-16",
+   "prix": [
+    {
+     "date": "2026-12-16",
+     "prix": 222750.0
+    }
+   ],
+   "meilleur_score": 31.9,
+   "url": "https://www.bienici.com/annonce/vente/colombes/appartement/2pieces/mgc-BPEBNQUPO281474977611619",
+   "titre": "T2 DE 45M² AVEC TERRASSE DE 10M²  A COLOMBES PROCHE TRANSPORTS ET COMMERCES",
+   "derniere_vue": "2026-12-16",
+   "nouvelle": true,
+   "baisse_prix_pct": 0.0
+  },
+  "bienici:ag773658-567448271": {
+   "premiere_vue": "2026-12-16",
+   "prix": [
+    {
+     "date": "2026-12-16",
+     "prix": 184000.0
+    }
+   ],
+   "meilleur_score": 29.7,
+   "url": "https://www.bienici.com/annonce/vente/aulnay-sous-bois/appartement/2pieces/ag773658-567448271",
+   "titre": "T2 - Aulnay-sous-Bois",
+   "derniere_vue": "2026-12-16",
+   "nouvelle": true,
+   "baisse_prix_pct": 0.0
+  },
+  "bienici:hektor-APOGEE-12269": {
+   "premiere_vue": "2026-12-16",
+   "prix": [
+    {
+     "date": "2026-12-16",
+     "prix": 115280.0
+    }
+   ],
+   "meilleur_score": 28.3,
+   "url": "https://www.bienici.com/annonce/vente/colombes/appartement/1piece/hektor-APOGEE-12269",
+   "titre": "Investissement en residence hotelière",
+   "derniere_vue": "2026-12-16",
+   "nouvelle": true,
+   "baisse_prix_pct": 0.0
+  },
+  "bienici:mgc-BPEBNCHDI281474977611415": {
+   "premiere_vue": "2026-12-16",
+   "prix": [
+    {
+     "date": "2026-12-16",
+     "prix": 218000.0
+    }
+   ],
+   "meilleur_score": 28.2,
+   "url": "https://www.bienici.com/annonce/vente/colombes/appartement/2pieces/mgc-BPEBNCHDI281474977611415",
+   "titre": "2 PIÈCES DE 42 M² AVEC GRAND BALCON DE 11 M² – FUTUR TRAMWAY T1 AU PIED DE LA RÉSIDENCE",
+   "derniere_vue": "2026-12-16",
+   "nouvelle": true,
+   "baisse_prix_pct": 0.0
+  },
+  "bienici:mgc-BPCTLAHOU281474977610447": {
+   "premiere_vue": "2026-12-16",
+   "prix": [
+    {
+     "date": "2026-12-16",
+     "prix": 229000.0
+    }
+   ],
+   "meilleur_score": 28.1,
+   "url": "https://www.bienici.com/annonce/vente/ivry-sur-seine/appartement/2pieces/mgc-BPCTLAHOU281474977610447",
+   "titre": "T2 PIÈCES AVEC LOGGIA OPPORTUNITÉ RARE !",
+   "derniere_vue": "2026-12-16",
+   "nouvelle": true,
+   "baisse_prix_pct": 0.0
+  },
+  "bienici:mgc-BPEBNQUPO281474977611626": {
+   "premiere_vue": "2026-12-16",
+   "prix": [
+    {
+     "date": "2026-12-16",
+     "prix": 183000.0
+    }
+   ],
+   "meilleur_score": 27.8,
+   "url": "https://www.bienici.com/annonce/vente/argenteuil/appartement/2pieces/mgc-BPEBNQUPO281474977611626",
+   "titre": "T2 en rez-de-jardin avec terrasse - CENTRE VILLE ARGENTEUIL- PROCHE GARE",
+   "derniere_vue": "2026-12-16",
+   "nouvelle": true,
+   "baisse_prix_pct": 0.0
+  },
+  "bienici:mgc-BPBSGYOBO281474977611476": {
+   "premiere_vue": "2026-12-16",
+   "prix": [
+    {
+     "date": "2026-12-16",
+     "prix": 169000.0
+    }
+   ],
+   "meilleur_score": 27.6,
+   "url": "https://www.bienici.com/annonce/vente/meaux/appartement/2pieces/mgc-BPBSGYOBO281474977611476",
+   "titre": "RETOUR DE LOT – T2 DE 50 M² DE HAUT STANDING À MEAUX – PTZ & FRAIS DE NOTAIRE OFFERTS*",
+   "derniere_vue": "2026-12-16",
+   "nouvelle": true,
+   "baisse_prix_pct": 0.0
+  },
+  "bienici:ag773658-567451223": {
+   "premiere_vue": "2026-12-16",
+   "prix": [
+    {
+     "date": "2026-12-16",
+     "prix": 126000.0
+    }
+   ],
+   "meilleur_score": 27.6,
+   "url": "https://www.bienici.com/annonce/vente/mantes-la-jolie/appartement/2pieces/ag773658-567451223",
+   "titre": "T2 - Mantes-la-Jolie",
+   "derniere_vue": "2026-12-16",
+   "nouvelle": true,
+   "baisse_prix_pct": 0.0
+  },
+  "bienici:mgc-BPCTLAHOU281474977610427": {
+   "premiere_vue": "2026-12-16",
+   "prix": [
+    {
+     "date": "2026-12-16",
+     "prix": 180000.0
+    }
+   ],
+   "meilleur_score": 27.1,
+   "url": "https://www.bienici.com/annonce/vente/creteil/appartement/2pieces/mgc-BPCTLAHOU281474977610427",
+   "titre": "T2 AU PIED DU MÉTRO LIGNE 8",
+   "derniere_vue": "2026-12-16",
+   "nouvelle": true,
+   "baisse_prix_pct": 0.0
+  },
+  "bienici:ag440414-567516857": {
+   "premiere_vue": "2026-12-16",
+   "prix": [
+    {
+     "date": "2026-12-16",
+     "prix": 169000.0
+    }
+   ],
+   "meilleur_score": 27.1,
+   "url": "https://www.bienici.com/annonce/vente/argenteuil/appartement/2pieces/ag440414-567516857",
+   "titre": "Appartement Argenteuil 2 pièce -  46.42 m2",
+   "derniere_vue": "2026-12-16",
+   "nouvelle": true,
+   "baisse_prix_pct": 0.0
+  },
+  "bienici:mgc-BPANTALPE281474977610409": {
+   "premiere_vue": "2026-12-16",
+   "prix": [
+    {
+     "date": "2026-12-16",
+     "prix": 169000.0
+    }
+   ],
+   "meilleur_score": 26.1,
+   "url": "https://www.bienici.com/annonce/vente/corbeil-essonnes/appartement/3pieces/mgc-BPANTALPE281474977610409",
+   "titre": "BAISSE DE PRIX - LANCEMENT COMMERCIAL - RER - PTZ - TVA REDUITE",
+   "derniere_vue": "2026-12-16",
+   "nouvelle": true,
+   "baisse_prix_pct": 0.0
+  },
+  "bienici:mgc-BPPSYTHHE281474977609738": {
+   "premiere_vue": "2026-12-16",
+   "prix": [
+    {
+     "date": "2026-12-16",
+     "prix": 137000.0
+    }
+   ],
+   "meilleur_score": 25.7,
+   "url": "https://www.bienici.com/annonce/vente/mantes-la-jolie/appartement/2pieces/mgc-BPPSYTHHE281474977609738",
+   "titre": "Appartement neuf 2 pièces 41 m² avec balcon",
+   "derniere_vue": "2026-12-16",
+   "nouvelle": true,
+   "baisse_prix_pct": 0.0
+  },
+  "bienici:mgc-BPBSGMAAN281474977611458": {
+   "premiere_vue": "2026-12-16",
+   "prix": [
+    {
+     "date": "2026-12-16",
+     "prix": 184000.0
+    }
+   ],
+   "meilleur_score": 25.6,
+   "url": "https://www.bienici.com/annonce/vente/meaux/appartement/2pieces/mgc-BPBSGMAAN281474977611458",
+   "titre": "T2 50 m² neuf – Meaux – PTZ, proche RER",
+   "derniere_vue": "2026-12-16",
+   "nouvelle": true,
+   "baisse_prix_pct": 0.0
+  },
+  "bienici:mgc-BPANTNIDI281474977609514": {
+   "premiere_vue": "2026-12-16",
+   "prix": [
+    {
+     "date": "2026-12-16",
+     "prix": 175000.0
+    }
+   ],
+   "meilleur_score": 24.9,
+   "url": "https://www.bienici.com/annonce/vente/evry-courcouronnes/appartement/2pieces/mgc-BPANTNIDI281474977609514",
+   "titre": "FRAIS DE NOTAIRE OFFERTS ! DEVENEZ PROPRIÉTAIRE D'UN 2 PIÈCES AVEC TERRASSE !",
+   "derniere_vue": "2026-12-16",
+   "nouvelle": true,
+   "baisse_prix_pct": 0.0
+  },
+  "bienici:mgc-BPANTNIDI281474977609513": {
+   "premiere_vue": "2026-12-16",
+   "prix": [
+    {
+     "date": "2026-12-16",
+     "prix": 200000.0
+    }
+   ],
+   "meilleur_score": 24.7,
+   "url": "https://www.bienici.com/annonce/vente/evry-courcouronnes/appartement/2pieces/mgc-BPANTNIDI281474977609513",
+   "titre": "FRAIS DE NOTAIRE OFFERTS ! GRAND 2 PIÈCES DE 50 M² + TERRASSE 8 M² !",
+   "derniere_vue": "2026-12-16",
+   "nouvelle": true,
+   "baisse_prix_pct": 0.0
+  },
+  "bienici:mgc-BPCTLAHOU281474977610458": {
+   "premiere_vue": "2026-12-16",
+   "prix": [
+    {
+     "date": "2026-12-16",
+     "prix": 235000.0
+    }
+   ],
+   "meilleur_score": 24.6,
+   "url": "https://www.bienici.com/annonce/vente/vitry-sur-seine/appartement/2pieces/mgc-BPCTLAHOU281474977610458",
+   "titre": "Vitry-sur-Seine – T2 neuf de 50 m² avec loggia de 5 m²",
+   "derniere_vue": "2026-12-16",
+   "nouvelle": true,
+   "baisse_prix_pct": 0.0
+  },
+  "bienici:immo-facile-61800449": {
+   "premiere_vue": "2026-12-16",
+   "prix": [
+    {
+     "date": "2026-12-16",
+     "prix": 160000.0
+    }
+   ],
+   "meilleur_score": 23.8,
+   "url": "https://www.bienici.com/annonce/vente/mantes-la-jolie/appartement/3pieces/immo-facile-61800449",
+   "titre": "APPARTEMENT - CENTRE VILLE - 3Pièces",
    "derniere_vue": "2026-12-16",
    "nouvelle": true,
    "baisse_prix_pct": 0.0
